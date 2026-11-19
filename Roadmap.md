@@ -3,6 +3,7 @@
 ## v0.x: Pre-alpha (now)
 - [x] Project scaffold, licensing, governance, CI
 - [ ] Ternary weight format spec
+- [ ] tern-convert v0.1: GGUF and safetensors readers, exact and quantize modes ([details](Tern-Convert))
 - [ ] Scalar reference implementation that loads a model and generates text
 
 ## v1.0: CPU engine

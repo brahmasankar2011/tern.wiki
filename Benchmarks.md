@@ -19,4 +19,4 @@ Benchmarks are part of the product. Every published number must be reproducible.
 - Results go in `bench/results/`.
 
 ## Comparison points
-llama.cpp and other ternary engines, used only as baselines.
+llama.cpp and other ternary engines, used only as baselines. The Microsoft BitNet (bitnet.cpp) run is a useful reference point for tokens/sec on the same machine.

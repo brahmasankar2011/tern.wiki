@@ -10,7 +10,7 @@ clients (CLI, HTTP API, Python, C API)
    CPU kernels   CUDA kernels   (plugin backends later)
 
 model loader <-> weight format (Tern format / GGUF ternary types)
-converters   <-> any ternary checkpoint (safetensors)
+tern-convert <-> GGUF and safetensors checkpoints -> .tern files
 ```
 
 ## Rules
@@ -26,6 +26,9 @@ converters   <-> any ternary checkpoint (safetensors)
 - `tern-server`: HTTP server
 - `tern-cli`: `tern` command
 - `tern-capi`: C API
+
+## Separate projects
+- [tern-convert](Tern-Convert): the converter, in its own repository, so the engine stays small.
 
 ## Languages
 Rust for the core and CPU kernels, CUDA C++ for GPU kernels, Python for converters and training. See the README for the reasoning.

@@ -1,6 +1,6 @@
 # Weight Format (draft)
 
-This is a design draft for discussion. The authoritative spec will live in `spec/` in the main repository.
+This is a design draft for discussion. The authoritative spec will live in `spec/` in the main repository and in the tern-convert repository.
 
 ## Packing
 - **Storage:** 5 trits per byte using base-3 (3^5 = 243, which fits in 8 bits). About 1.6 bits per weight.
@@ -13,7 +13,7 @@ One scale per tensor or per group. Group size is a field in the file header.
 Embeddings, norms, and the output head stay in fp16 or bf16.
 
 ## Container
-Extend GGUF with ternary tensor types first, for ecosystem compatibility. Introduce a custom container only if GGUF blocks a needed feature.
+The `.tern` container has a binary header, a JSON header, and 64-byte-aligned tensor data. Ordinary tensors keep their original bytes. See [Tern Convert](Tern-Convert) for the converter side.
 
 ## Versioning
 Every file carries a format version. Readers must reject unknown major versions and load older minor versions.
