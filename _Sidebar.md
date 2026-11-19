@@ -8,5 +8,6 @@
 - [CUDA](CUDA)
 - [Benchmarks](Benchmarks)
 - [Roadmap](Roadmap)
+- [Tern Convert](Tern Convert)
 - [Contributing](Contributing)
 - [FAQ](FAQ)
